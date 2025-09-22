@@ -1,0 +1,12 @@
+body{
+    background-color: lightgreen;
+}
+.btn{
+    background-color: burlywood;
+    font-family: fantasy;
+    color: rgb(92, 145, 236);
+    padding: 10px 20px;
+    border: 8px solid rgb(92, 145, 236);
+    border-radius: 5px;
+    cursor: pointer;
+}
