@@ -1,12 +1,37 @@
-body{
-    background-color: lightgreen;
+/* Fondo general */
+body {
+  /* color “fallback” si no carga la imagen */
+  background-color: lightgreen;
+  background-image: url("https://th.bing.com/th/id/OIP.uD62qS8eU4MMLkXVx9Z_sQHaD0?w=315&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+  background-size: cover;        /* La imagen cubre todo */
+  background-repeat: no-repeat;  /* No se repite */
+  background-attachment: fixed;  /* Efecto parallax (en móviles puede ignorarse) */
 }
-.btn{
-    background-color: burlywood;
-    font-family: fantasy;
-    color: rgb(92, 145, 236);
-    padding: 10px 20px;
-    border: 8px solid rgb(92, 145, 236);
-    border-radius: 5px;
-    cursor: pointer;
+
+/* Botón base para la Tarea 2 (no pisa .btn-primary, etc.) */
+.btn-base {
+  background-color: burlywood;
+  font-family: fantasy;
+  color: rgb(92, 145, 236);
+  padding: 10px 20px;
+  border: 4px solid rgb(92, 145, 236);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Imágenes de la galería cuadrada */
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* Recorta lo que sobre para que todas “parezcan” del mismo tamaño */
+  display: block;
+}
+
+/* === Media Queries === */
+/* En pantallas <= 768px quito la imagen para que se vea el color y cambie a lightblue */
+@media (max-width: 768px) {
+  body {
+    background-image: none;  /* Importante para que se vea el color */
+    background-color: lightblue;
+  }
 }
